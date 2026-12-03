@@ -1,3 +1,8 @@
+#!/bin/bash
+export SCRIPT_DIR=`realpath $0`
+export SCRIPT_DIR=`dirname $SCRIPT_DIR`
+cd $SCRIPT_DIR
+
 ./vaddio_control.py stream get
 
 ./vaddio_control.py stream off
