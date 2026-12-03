@@ -1,0 +1,11 @@
+Can you create a cli control from my vaddio camera that automaticly makes it face forward?
+The vaddio cameras username is and password should be enterend into the script if need be
+The camera model is a ConfernfnceShot AV
+You can reach the camera at vaddio-conferenceshot-av-d8-80-39-a9-68-08.lan
+Prompt me for any creds you need
+
+
+agy   --dangerously-skip-permissions
+
+agy --conversation=3842a4fe-f5f8-4e9e-9654-cc8f657a3b07
+agy --conversation=fbd3954e-300a-4416-a718-923653e14d6a
